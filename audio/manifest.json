@@ -1,0 +1,368 @@
+{
+  "engine": "edge-tts",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-8%",
+  "days": "1-5",
+  "clips": [
+    {
+      "day": 1,
+      "key": "close",
+      "file": "d1_close.mp3",
+      "kb": 27
+    },
+    {
+      "day": 1,
+      "key": "meaning",
+      "file": "d1_meaning.mp3",
+      "kb": 36
+    },
+    {
+      "day": 1,
+      "key": "p1",
+      "file": "d1_p1.mp3",
+      "kb": 393
+    },
+    {
+      "day": 1,
+      "key": "p2",
+      "file": "d1_p2.mp3",
+      "kb": 173
+    },
+    {
+      "day": 1,
+      "key": "p3",
+      "file": "d1_p3.mp3",
+      "kb": 318
+    },
+    {
+      "day": 1,
+      "key": "p4",
+      "file": "d1_p4.mp3",
+      "kb": 304
+    },
+    {
+      "day": 1,
+      "key": "q1",
+      "file": "d1_q1.mp3",
+      "kb": 33
+    },
+    {
+      "day": 1,
+      "key": "q2",
+      "file": "d1_q2.mp3",
+      "kb": 41
+    },
+    {
+      "day": 1,
+      "key": "q3",
+      "file": "d1_q3.mp3",
+      "kb": 44
+    },
+    {
+      "day": 1,
+      "key": "q4",
+      "file": "d1_q4.mp3",
+      "kb": 34
+    },
+    {
+      "day": 1,
+      "key": "title",
+      "file": "d1_title.mp3",
+      "kb": 14
+    },
+    {
+      "day": 1,
+      "key": "verse",
+      "file": "d1_verse.mp3",
+      "kb": 57
+    },
+    {
+      "day": 2,
+      "key": "close",
+      "file": "d2_close.mp3",
+      "kb": 26
+    },
+    {
+      "day": 2,
+      "key": "meaning",
+      "file": "d2_meaning.mp3",
+      "kb": 29
+    },
+    {
+      "day": 2,
+      "key": "p1",
+      "file": "d2_p1.mp3",
+      "kb": 85
+    },
+    {
+      "day": 2,
+      "key": "p2",
+      "file": "d2_p2.mp3",
+      "kb": 220
+    },
+    {
+      "day": 2,
+      "key": "p3",
+      "file": "d2_p3.mp3",
+      "kb": 169
+    },
+    {
+      "day": 2,
+      "key": "p4",
+      "file": "d2_p4.mp3",
+      "kb": 185
+    },
+    {
+      "day": 2,
+      "key": "q1",
+      "file": "d2_q1.mp3",
+      "kb": 41
+    },
+    {
+      "day": 2,
+      "key": "q2",
+      "file": "d2_q2.mp3",
+      "kb": 44
+    },
+    {
+      "day": 2,
+      "key": "q3",
+      "file": "d2_q3.mp3",
+      "kb": 38
+    },
+    {
+      "day": 2,
+      "key": "q4",
+      "file": "d2_q4.mp3",
+      "kb": 40
+    },
+    {
+      "day": 2,
+      "key": "title",
+      "file": "d2_title.mp3",
+      "kb": 13
+    },
+    {
+      "day": 2,
+      "key": "verse",
+      "file": "d2_verse.mp3",
+      "kb": 53
+    },
+    {
+      "day": 3,
+      "key": "close",
+      "file": "d3_close.mp3",
+      "kb": 27
+    },
+    {
+      "day": 3,
+      "key": "meaning",
+      "file": "d3_meaning.mp3",
+      "kb": 32
+    },
+    {
+      "day": 3,
+      "key": "p1",
+      "file": "d3_p1.mp3",
+      "kb": 202
+    },
+    {
+      "day": 3,
+      "key": "p2",
+      "file": "d3_p2.mp3",
+      "kb": 369
+    },
+    {
+      "day": 3,
+      "key": "p3",
+      "file": "d3_p3.mp3",
+      "kb": 181
+    },
+    {
+      "day": 3,
+      "key": "p4",
+      "file": "d3_p4.mp3",
+      "kb": 133
+    },
+    {
+      "day": 3,
+      "key": "q1",
+      "file": "d3_q1.mp3",
+      "kb": 48
+    },
+    {
+      "day": 3,
+      "key": "q2",
+      "file": "d3_q2.mp3",
+      "kb": 42
+    },
+    {
+      "day": 3,
+      "key": "q3",
+      "file": "d3_q3.mp3",
+      "kb": 44
+    },
+    {
+      "day": 3,
+      "key": "q4",
+      "file": "d3_q4.mp3",
+      "kb": 37
+    },
+    {
+      "day": 3,
+      "key": "title",
+      "file": "d3_title.mp3",
+      "kb": 13
+    },
+    {
+      "day": 3,
+      "key": "verse",
+      "file": "d3_verse.mp3",
+      "kb": 58
+    },
+    {
+      "day": 4,
+      "key": "close",
+      "file": "d4_close.mp3",
+      "kb": 27
+    },
+    {
+      "day": 4,
+      "key": "meaning",
+      "file": "d4_meaning.mp3",
+      "kb": 28
+    },
+    {
+      "day": 4,
+      "key": "p1",
+      "file": "d4_p1.mp3",
+      "kb": 43
+    },
+    {
+      "day": 4,
+      "key": "p2",
+      "file": "d4_p2.mp3",
+      "kb": 73
+    },
+    {
+      "day": 4,
+      "key": "p3",
+      "file": "d4_p3.mp3",
+      "kb": 27
+    },
+    {
+      "day": 4,
+      "key": "p4",
+      "file": "d4_p4.mp3",
+      "kb": 68
+    },
+    {
+      "day": 4,
+      "key": "q1",
+      "file": "d4_q1.mp3",
+      "kb": 47
+    },
+    {
+      "day": 4,
+      "key": "q2",
+      "file": "d4_q2.mp3",
+      "kb": 43
+    },
+    {
+      "day": 4,
+      "key": "q3",
+      "file": "d4_q3.mp3",
+      "kb": 43
+    },
+    {
+      "day": 4,
+      "key": "q4",
+      "file": "d4_q4.mp3",
+      "kb": 36
+    },
+    {
+      "day": 4,
+      "key": "title",
+      "file": "d4_title.mp3",
+      "kb": 13
+    },
+    {
+      "day": 4,
+      "key": "verse",
+      "file": "d4_verse.mp3",
+      "kb": 43
+    },
+    {
+      "day": 5,
+      "key": "close",
+      "file": "d5_close.mp3",
+      "kb": 27
+    },
+    {
+      "day": 5,
+      "key": "meaning",
+      "file": "d5_meaning.mp3",
+      "kb": 29
+    },
+    {
+      "day": 5,
+      "key": "p1",
+      "file": "d5_p1.mp3",
+      "kb": 68
+    },
+    {
+      "day": 5,
+      "key": "p2",
+      "file": "d5_p2.mp3",
+      "kb": 46
+    },
+    {
+      "day": 5,
+      "key": "p3",
+      "file": "d5_p3.mp3",
+      "kb": 114
+    },
+    {
+      "day": 5,
+      "key": "p4",
+      "file": "d5_p4.mp3",
+      "kb": 106
+    },
+    {
+      "day": 5,
+      "key": "q1",
+      "file": "d5_q1.mp3",
+      "kb": 47
+    },
+    {
+      "day": 5,
+      "key": "q2",
+      "file": "d5_q2.mp3",
+      "kb": 46
+    },
+    {
+      "day": 5,
+      "key": "q3",
+      "file": "d5_q3.mp3",
+      "kb": 43
+    },
+    {
+      "day": 5,
+      "key": "q4",
+      "file": "d5_q4.mp3",
+      "kb": 38
+    },
+    {
+      "day": 5,
+      "key": "title",
+      "file": "d5_title.mp3",
+      "kb": 13
+    },
+    {
+      "day": 5,
+      "key": "verse",
+      "file": "d5_verse.mp3",
+      "kb": 52
+    }
+  ]
+}
