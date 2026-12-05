@@ -2,7 +2,7 @@
   "engine": "edge-tts",
   "voice": "en-US-ChristopherNeural",
   "rate": "-8%",
-  "days": "1-5",
+  "days": "1-6",
   "clips": [
     {
       "day": 1,
@@ -363,6 +363,78 @@
       "key": "verse",
       "file": "d5_verse.mp3",
       "kb": 52
+    },
+    {
+      "day": 6,
+      "key": "close",
+      "file": "d6_close.mp3",
+      "kb": 30
+    },
+    {
+      "day": 6,
+      "key": "meaning",
+      "file": "d6_meaning.mp3",
+      "kb": 32
+    },
+    {
+      "day": 6,
+      "key": "p1",
+      "file": "d6_p1.mp3",
+      "kb": 386
+    },
+    {
+      "day": 6,
+      "key": "p2",
+      "file": "d6_p2.mp3",
+      "kb": 337
+    },
+    {
+      "day": 6,
+      "key": "p3",
+      "file": "d6_p3.mp3",
+      "kb": 113
+    },
+    {
+      "day": 6,
+      "key": "p4",
+      "file": "d6_p4.mp3",
+      "kb": 245
+    },
+    {
+      "day": 6,
+      "key": "q1",
+      "file": "d6_q1.mp3",
+      "kb": 48
+    },
+    {
+      "day": 6,
+      "key": "q2",
+      "file": "d6_q2.mp3",
+      "kb": 45
+    },
+    {
+      "day": 6,
+      "key": "q3",
+      "file": "d6_q3.mp3",
+      "kb": 41
+    },
+    {
+      "day": 6,
+      "key": "q4",
+      "file": "d6_q4.mp3",
+      "kb": 44
+    },
+    {
+      "day": 6,
+      "key": "title",
+      "file": "d6_title.mp3",
+      "kb": 16
+    },
+    {
+      "day": 6,
+      "key": "verse",
+      "file": "d6_verse.mp3",
+      "kb": 66
     }
   ]
 }
