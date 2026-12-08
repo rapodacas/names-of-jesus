@@ -47,6 +47,11 @@ html,body{width:100%;height:100%;background:#0a0a0a;color:#f4f4f4;overflow:hidde
 .cell em{position:absolute;top:6px;right:8px;color:#8fd19e;font-style:normal;font-weight:bold}
 .toplabel{position:absolute;top:6.5vh;left:0;right:0;text-align:center;font-size:2.3vh;letter-spacing:.2em;text-transform:uppercase;color:#8a8a8a;font-weight:bold;padding:0 6vw}
 .ptext{max-width:20em;max-height:62vh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.plist{max-width:20em;max-height:66vh;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 auto}
+.pblock{margin:0 auto}
+.pblock .vtext.pv{max-width:20em;margin:0 auto}
+.pblock .vref{margin-top:1.4vh}
+.pbreak{border-top:1px solid rgba(255,210,122,.22);width:55%;margin:3.4vh auto 0}
 .vn{font-size:.5em;color:#caa24a;font-weight:bold;vertical-align:super;margin-right:2px}
 .resp{display:block;margin:3vh auto 0;width:90%;max-width:30em;min-height:15vh;background:#141210;border:1px solid #3a3222;border-radius:10px;color:#ece6da;font-family:inherit;font-size:2.3vh;line-height:1.45;padding:12px;resize:vertical}
 .resp:focus{outline:none;border-color:#ffd27a}
@@ -91,11 +96,26 @@ html,body{width:100%;height:100%;background:#0a0a0a;color:#f4f4f4;overflow:hidde
  function speakTextFor(day,beat){if(beat.t==='title')return day.title;if(beat.t==='meaning')return day.meaning;if(beat.t==='verse')return day.anchorText?(day.anchorText+'. '+(day.anchorRef||'')):day.meaning;if(beat.t==='pass'){var p=beat.p;return (p.verses&&p.verses.length)?p.verses.map(function(v){return v.t}).join(' '):'';}if(beat.t==='q')return beat.text;if(beat.t==='close')return 'Carry it with you today. '+day.title;return '';}
  function beatKey(beat){if(beat.t==='pass')return 'p'+(beat.i+1);if(beat.t==='q')return 'q'+beat.n;return beat.t;}
  function audioURL(day,beat){var base=window.NOJ_AUDIO;if(!base)return '';return base.replace(/\/$/,'')+'/d'+day.d+'_'+beatKey(beat)+'.mp3';}
+ function _versesHTML(vs){return (vs.length===1)?esc(vs[0].t):vs.map(function(v){return '<sup class="vn">'+v.n+'</sup>'+esc(v.t)}).join(' ');}
+ function _wrapQ(inner){return ('“'+inner+'”').replace('“"','“').replace(/"”$/,'”');}
+ function _vset(ref){var c=ref.lastIndexOf(':');var spec=(c>=0?ref.slice(c+1):ref).trim();var set={},ok=false;spec.split(',').forEach(function(seg){seg=seg.trim();var m=seg.match(/^(\d+)(?:\s*[-–]\s*(\d+))?$/);if(!m)return;ok=true;var a=+m[1],b=m[2]?+m[2]:a;for(var x=a;x<=b;x++)set[x]=true;});return ok?set:null;}
+ function splitPassages(p){
+  var raw=(p.label||p.ref||''),verses=p.verses||[];
+  var parts=raw.split('·').map(function(s){return s.trim();}).filter(Boolean);
+  if(parts.length<=1)return [{ref:raw,verses:verses}];
+  var sets=parts.map(_vset);
+  if(sets.indexOf(null)>=0)return null;
+  var out=[],vi=0;
+  for(var k=0;k<parts.length;k++){var set=sets[k],grp=[];while(vi<verses.length&&set[verses[vi].n]&&(grp.length===0||verses[vi].n>grp[grp.length-1].n)){grp.push(verses[vi]);vi++;}out.push({ref:parts[k],verses:grp});}
+  if(vi!==verses.length)return null;
+  for(var j=0;j<out.length;j++){if(out[j].verses.length===0)return null;}
+  return out;
+ }
  function beatHTML(day,beat){
   if(beat.t==='title')return '<div class="kick">December · Day '+day.d+'</div><div class="name">'+esc(day.title)+'</div><div class="count">'+esc(xmas(day.d))+'</div>';
   if(beat.t==='meaning')return '<div class="kick">He is…</div><div class="meaning">'+esc(day.meaning)+'</div>';
   if(beat.t==='verse'){if(!day.anchorText)return '<div class="meaning">'+esc(day.meaning)+'</div>';return '<div class="vtext">“'+esc(day.anchorText)+'”</div><div class="vref">'+esc(day.anchorRef)+' <span class="tr">(NIV 1984)</span></div>';}
-  if(beat.t==='pass'){var p=beat.p;var inner;if(p.verses&&p.verses.length){inner=(p.verses.length===1)?esc(p.verses[0].t):p.verses.map(function(v){return '<sup class="vn">'+v.n+'</sup>'+esc(v.t)}).join(' ');}else{inner='(not available)';}var disp=('“'+inner+'”').replace('“"','“').replace(/"”$/,'”');return '<div class="toplabel">Read &amp; meditate · '+(beat.i+1)+' of '+beat.n+'</div><div class="vtext ptext">'+disp+'</div><div class="vref">'+esc(p.label||p.ref)+' <span class="tr">(NIV 1984)</span></div>';}
+  if(beat.t==='pass'){var p=beat.p;var top='<div class="toplabel">Read &amp; meditate · '+(beat.i+1)+' of '+beat.n+'</div>';if(!(p.verses&&p.verses.length)){return top+'<div class="vtext ptext">“(not available)”</div><div class="vref">'+esc(p.label||p.ref||'')+' <span class="tr">(NIV 1984)</span></div>';}var ps=splitPassages(p);if(ps&&ps.length>1){var blocks=ps.map(function(pp){return '<div class="pblock"><div class="vtext pv">'+_wrapQ(_versesHTML(pp.verses))+'</div><div class="vref">'+esc(pp.ref)+' <span class="tr">(NIV 1984)</span></div></div>';}).join('<div class="pbreak"></div>');return top+'<div class="plist">'+blocks+'</div>';}var disp=_wrapQ(_versesHTML(p.verses));return top+'<div class="vtext ptext">'+disp+'</div><div class="vref">'+esc(p.label||p.ref||'')+' <span class="tr">(NIV 1984)</span></div>';}
   if(beat.t==='q')return '<div class="qn">Reflect · '+beat.n+' of '+beat.total+'</div><div class="qtext">'+esc(beat.text)+'</div><textarea class="resp" id="resp" placeholder="Speak or type your response… (saved on this device)"></textarea><div class="microw" id="microw"><button class="mic" id="mic" type="button">&#127908; Speak</button><span class="michint" id="michint"></span></div>';
   var read=getRead(),isR=read.indexOf(day.d)>=0;var nd=di<30?DAYS[di+1]:null;
   return '<div class="kick">Carry it with you today</div><div class="name" style="font-size:6vh">'+esc(day.title)+'</div><div class="row" style="margin-top:3vh"><button id="readbtn" class="btn'+(isR?' done':'')+'">'+(isR?'✓ Completed':'Mark complete')+'</button></div>'+(nd?'<button id="nextday" class="btn ghost" style="margin-top:2vh">Next: '+esc(nd.title)+' ›</button>':'<div class="count" style="margin-top:2vh">You’ve reached the end of the journey ✨</div>');
