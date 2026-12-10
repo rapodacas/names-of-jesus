@@ -435,6 +435,426 @@
       "key": "verse",
       "file": "d6_verse.mp3",
       "kb": 66
+    },
+    {
+      "day": 9,
+      "key": "title",
+      "file": "d9_title.mp3",
+      "chars": 14,
+      "kb": 12
+    },
+    {
+      "day": 9,
+      "key": "meaning",
+      "file": "d9_meaning.mp3",
+      "chars": 48,
+      "kb": 22
+    },
+    {
+      "day": 9,
+      "key": "verse",
+      "file": "d9_verse.mp3",
+      "chars": 156,
+      "kb": 72
+    },
+    {
+      "day": 9,
+      "key": "p1",
+      "file": "d9_p1.mp3",
+      "chars": 649,
+      "kb": 233
+    },
+    {
+      "day": 9,
+      "key": "q1",
+      "file": "d9_q1.mp3",
+      "chars": 155,
+      "kb": 67
+    },
+    {
+      "day": 9,
+      "key": "p2",
+      "file": "d9_p2.mp3",
+      "chars": 358,
+      "kb": 127
+    },
+    {
+      "day": 9,
+      "key": "q2",
+      "file": "d9_q2.mp3",
+      "chars": 133,
+      "kb": 60
+    },
+    {
+      "day": 9,
+      "key": "p3",
+      "file": "d9_p3.mp3",
+      "chars": 961,
+      "kb": 396
+    },
+    {
+      "day": 9,
+      "key": "q3",
+      "file": "d9_q3.mp3",
+      "chars": 139,
+      "kb": 57
+    },
+    {
+      "day": 9,
+      "key": "p4",
+      "file": "d9_p4.mp3",
+      "chars": 388,
+      "kb": 144
+    },
+    {
+      "day": 9,
+      "key": "q4",
+      "file": "d9_q4.mp3",
+      "chars": 140,
+      "kb": 60
+    },
+    {
+      "day": 9,
+      "key": "close",
+      "file": "d9_close.mp3",
+      "chars": 39,
+      "kb": 26
+    },
+    {
+      "day": 10,
+      "key": "title",
+      "file": "d10_title.mp3",
+      "chars": 12,
+      "kb": 12
+    },
+    {
+      "day": 10,
+      "key": "meaning",
+      "file": "d10_meaning.mp3",
+      "chars": 52,
+      "kb": 25
+    },
+    {
+      "day": 10,
+      "key": "verse",
+      "file": "d10_verse.mp3",
+      "chars": 152,
+      "kb": 68
+    },
+    {
+      "day": 10,
+      "key": "p1",
+      "file": "d10_p1.mp3",
+      "chars": 339,
+      "kb": 126
+    },
+    {
+      "day": 10,
+      "key": "q1",
+      "file": "d10_q1.mp3",
+      "chars": 141,
+      "kb": 51
+    },
+    {
+      "day": 10,
+      "key": "p2",
+      "file": "d10_p2.mp3",
+      "chars": 304,
+      "kb": 108
+    },
+    {
+      "day": 10,
+      "key": "q2",
+      "file": "d10_q2.mp3",
+      "chars": 127,
+      "kb": 50
+    },
+    {
+      "day": 10,
+      "key": "p3",
+      "file": "d10_p3.mp3",
+      "chars": 263,
+      "kb": 103
+    },
+    {
+      "day": 10,
+      "key": "q3",
+      "file": "d10_q3.mp3",
+      "chars": 134,
+      "kb": 53
+    },
+    {
+      "day": 10,
+      "key": "p4",
+      "file": "d10_p4.mp3",
+      "chars": 303,
+      "kb": 115
+    },
+    {
+      "day": 10,
+      "key": "q4",
+      "file": "d10_q4.mp3",
+      "chars": 169,
+      "kb": 71
+    },
+    {
+      "day": 10,
+      "key": "close",
+      "file": "d10_close.mp3",
+      "chars": 37,
+      "kb": 25
+    },
+    {
+      "day": 11,
+      "key": "title",
+      "file": "d11_title.mp3",
+      "chars": 10,
+      "kb": 11
+    },
+    {
+      "day": 11,
+      "key": "meaning",
+      "file": "d11_meaning.mp3",
+      "chars": 52,
+      "kb": 27
+    },
+    {
+      "day": 11,
+      "key": "verse",
+      "file": "d11_verse.mp3",
+      "chars": 91,
+      "kb": 49
+    },
+    {
+      "day": 11,
+      "key": "p1",
+      "file": "d11_p1.mp3",
+      "chars": 373,
+      "kb": 148
+    },
+    {
+      "day": 11,
+      "key": "q1",
+      "file": "d11_q1.mp3",
+      "chars": 145,
+      "kb": 62
+    },
+    {
+      "day": 11,
+      "key": "p2",
+      "file": "d11_p2.mp3",
+      "chars": 249,
+      "kb": 96
+    },
+    {
+      "day": 11,
+      "key": "q2",
+      "file": "d11_q2.mp3",
+      "chars": 152,
+      "kb": 63
+    },
+    {
+      "day": 11,
+      "key": "p3",
+      "file": "d11_p3.mp3",
+      "chars": 448,
+      "kb": 166
+    },
+    {
+      "day": 11,
+      "key": "q3",
+      "file": "d11_q3.mp3",
+      "chars": 131,
+      "kb": 57
+    },
+    {
+      "day": 11,
+      "key": "p4",
+      "file": "d11_p4.mp3",
+      "chars": 92,
+      "kb": 34
+    },
+    {
+      "day": 11,
+      "key": "q4",
+      "file": "d11_q4.mp3",
+      "chars": 154,
+      "kb": 63
+    },
+    {
+      "day": 11,
+      "key": "close",
+      "file": "d11_close.mp3",
+      "chars": 35,
+      "kb": 25
+    },
+    {
+      "day": 12,
+      "key": "title",
+      "file": "d12_title.mp3",
+      "chars": 12,
+      "kb": 12
+    },
+    {
+      "day": 12,
+      "key": "meaning",
+      "file": "d12_meaning.mp3",
+      "chars": 44,
+      "kb": 22
+    },
+    {
+      "day": 12,
+      "key": "verse",
+      "file": "d12_verse.mp3",
+      "chars": 95,
+      "kb": 56
+    },
+    {
+      "day": 12,
+      "key": "p1",
+      "file": "d12_p1.mp3",
+      "chars": 257,
+      "kb": 95
+    },
+    {
+      "day": 12,
+      "key": "q1",
+      "file": "d12_q1.mp3",
+      "chars": 176,
+      "kb": 68
+    },
+    {
+      "day": 12,
+      "key": "p2",
+      "file": "d12_p2.mp3",
+      "chars": 1013,
+      "kb": 372
+    },
+    {
+      "day": 12,
+      "key": "q2",
+      "file": "d12_q2.mp3",
+      "chars": 147,
+      "kb": 59
+    },
+    {
+      "day": 12,
+      "key": "p3",
+      "file": "d12_p3.mp3",
+      "chars": 1022,
+      "kb": 374
+    },
+    {
+      "day": 12,
+      "key": "q3",
+      "file": "d12_q3.mp3",
+      "chars": 122,
+      "kb": 55
+    },
+    {
+      "day": 12,
+      "key": "p4",
+      "file": "d12_p4.mp3",
+      "chars": 1369,
+      "kb": 492
+    },
+    {
+      "day": 12,
+      "key": "q4",
+      "file": "d12_q4.mp3",
+      "chars": 166,
+      "kb": 64
+    },
+    {
+      "day": 12,
+      "key": "close",
+      "file": "d12_close.mp3",
+      "chars": 37,
+      "kb": 26
+    },
+    {
+      "day": 13,
+      "key": "title",
+      "file": "d13_title.mp3",
+      "chars": 15,
+      "kb": 13
+    },
+    {
+      "day": 13,
+      "key": "meaning",
+      "file": "d13_meaning.mp3",
+      "chars": 58,
+      "kb": 27
+    },
+    {
+      "day": 13,
+      "key": "verse",
+      "file": "d13_verse.mp3",
+      "chars": 183,
+      "kb": 79
+    },
+    {
+      "day": 13,
+      "key": "p1",
+      "file": "d13_p1.mp3",
+      "chars": 1024,
+      "kb": 390
+    },
+    {
+      "day": 13,
+      "key": "q1",
+      "file": "d13_q1.mp3",
+      "chars": 132,
+      "kb": 55
+    },
+    {
+      "day": 13,
+      "key": "p2",
+      "file": "d13_p2.mp3",
+      "chars": 2424,
+      "kb": 921
+    },
+    {
+      "day": 13,
+      "key": "q2",
+      "file": "d13_q2.mp3",
+      "chars": 159,
+      "kb": 71
+    },
+    {
+      "day": 13,
+      "key": "p3",
+      "file": "d13_p3.mp3",
+      "chars": 944,
+      "kb": 331
+    },
+    {
+      "day": 13,
+      "key": "q3",
+      "file": "d13_q3.mp3",
+      "chars": 151,
+      "kb": 60
+    },
+    {
+      "day": 13,
+      "key": "p4",
+      "file": "d13_p4.mp3",
+      "chars": 1268,
+      "kb": 492
+    },
+    {
+      "day": 13,
+      "key": "q4",
+      "file": "d13_q4.mp3",
+      "chars": 128,
+      "kb": 54
+    },
+    {
+      "day": 13,
+      "key": "close",
+      "file": "d13_close.mp3",
+      "chars": 40,
+      "kb": 27
     }
   ]
 }
